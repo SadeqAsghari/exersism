@@ -1,0 +1,1036 @@
+<document>
+  <page>
+    <table rows="17" cols="19">
+      <row>
+        <cell colspan="3">A Small</cell>
+        <cell />
+        <cell colspan="5">Systematic</cell>
+        <cell />
+        <cell colspan="3">Literary</cell>
+        <cell />
+        <cell>Review</cell>
+        <cell />
+        <cell>on</cell>
+        <cell />
+        <cell>"Neuro-</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell colspan="11">symbolic</cell>
+        <cell />
+        <cell colspan="7">integration"</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell colspan="19">Mohammad SadeqAsghari</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell colspan="19">5670006</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell colspan="19">15/06/2025</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell>1. Details</cell>
+        <cell />
+        <cell colspan="5">of the</cell>
+        <cell />
+        <cell colspan="11">proposal</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell colspan="5">1.1 This project “Neuro-symbolic methodology.</cell>
+        <cell />
+        <cell colspan="13">is a systematic literature review (SLR) focusing on integration”. The review employs the PRISMA</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell colspan="19">1.2 This project falls into the standard category</cell>
+      </row>
+      <row>
+        <cell colspan="19" />
+      </row>
+      <row>
+        <cell colspan="19">1.3 The maximum points for this project are 12.5 points</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="41" cols="97">
+      <row>
+        <cell colspan="21">2. Introduction</cell>
+        <cell colspan="76" />
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="59">2.1 Background and motivation of the study</cell>
+        <cell colspan="38" />
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="13">Neuro-symbolic</cell>
+        <cell />
+        <cell colspan="5">AI</cell>
+        <cell />
+        <cell colspan="9">represents</cell>
+        <cell />
+        <cell colspan="3">the</cell>
+        <cell />
+        <cell colspan="15">convergence</cell>
+        <cell />
+        <cell colspan="3">of</cell>
+        <cell />
+        <cell colspan="9">two</cell>
+        <cell />
+        <cell colspan="7">principal</cell>
+        <cell />
+        <cell colspan="13">paradigms</cell>
+        <cell />
+        <cell colspan="3">in</cell>
+        <cell />
+        <cell colspan="7">artificial</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="11">intelligence:</cell>
+        <cell />
+        <cell colspan="7">neural</cell>
+        <cell />
+        <cell colspan="9">networks,</cell>
+        <cell />
+        <cell colspan="5">which</cell>
+        <cell />
+        <cell colspan="5">are</cell>
+        <cell />
+        <cell colspan="11">efficient</cell>
+        <cell />
+        <cell colspan="5">in</cell>
+        <cell />
+        <cell colspan="11">data-driven</cell>
+        <cell />
+        <cell colspan="11">learning,</cell>
+        <cell />
+        <cell colspan="5">and</cell>
+        <cell />
+        <cell colspan="7">symbolic</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="9">reasoning,</cell>
+        <cell />
+        <cell colspan="6">which</cell>
+        <cell colspan="2" />
+        <cell colspan="5">offers</cell>
+        <cell />
+        <cell colspan="15">explainability</cell>
+        <cell />
+        <cell colspan="5">and</cell>
+        <cell />
+        <cell colspan="9">logical</cell>
+        <cell />
+        <cell colspan="13">inference.</cell>
+        <cell />
+        <cell colspan="5">This</cell>
+        <cell />
+        <cell colspan="7">hybrid</cell>
+        <cell />
+        <cell colspan="13">methodology</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="97">combines the adaptability of neural networks with symbolic AI’s interpretability and formal</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="97">reasoning abilities, which provide a practical framework for various domain applications.</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="5">Neural</cell>
+        <cell />
+        <cell colspan="9">networks</cell>
+        <cell colspan="2" />
+        <cell colspan="4">have</cell>
+        <cell />
+        <cell colspan="11">successfully</cell>
+        <cell />
+        <cell colspan="13">uncovered</cell>
+        <cell />
+        <cell colspan="13">patterns</cell>
+        <cell />
+        <cell colspan="3">and</cell>
+        <cell />
+        <cell colspan="15">relationships</cell>
+        <cell />
+        <cell>in</cell>
+        <cell />
+        <cell colspan="5">large</cell>
+        <cell />
+        <cell colspan="7">datasets.</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="3">They</cell>
+        <cell />
+        <cell colspan="3">are</cell>
+        <cell />
+        <cell colspan="5">highly</cell>
+        <cell />
+        <cell colspan="9">effective</cell>
+        <cell />
+        <cell colspan="3">in</cell>
+        <cell />
+        <cell colspan="9">scenarios</cell>
+        <cell />
+        <cell colspan="7">with</cell>
+        <cell />
+        <cell colspan="11">abundant</cell>
+        <cell />
+        <cell colspan="7">data,</cell>
+        <cell />
+        <cell colspan="7">making</cell>
+        <cell />
+        <cell colspan="7">them</cell>
+        <cell />
+        <cell colspan="3">the</cell>
+        <cell />
+        <cell colspan="9">backbone</cell>
+        <cell />
+        <cell>of</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="5">modern</cell>
+        <cell />
+        <cell colspan="9">machine</cell>
+        <cell colspan="2" />
+        <cell colspan="8">learning.</cell>
+        <cell />
+        <cell colspan="11">However,</cell>
+        <cell />
+        <cell colspan="7">these</cell>
+        <cell />
+        <cell colspan="9">models</cell>
+        <cell />
+        <cell colspan="9">often</cell>
+        <cell />
+        <cell colspan="3">act</cell>
+        <cell />
+        <cell>as</cell>
+        <cell />
+        <cell colspan="9">"black</cell>
+        <cell />
+        <cell colspan="9">boxes,"</cell>
+        <cell />
+        <cell colspan="5">lacking</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="97">transparency in decision-making processes. This lack of interpretability limits their adoption</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell>in</cell>
+        <cell />
+        <cell colspan="7">critical</cell>
+        <cell />
+        <cell colspan="9">domains</cell>
+        <cell />
+        <cell colspan="3">such</cell>
+        <cell />
+        <cell colspan="3">as</cell>
+        <cell />
+        <cell colspan="11">healthcare</cell>
+        <cell />
+        <cell colspan="5">and</cell>
+        <cell />
+        <cell colspan="13">finance,</cell>
+        <cell />
+        <cell colspan="7">where</cell>
+        <cell />
+        <cell colspan="3">trust</cell>
+        <cell />
+        <cell colspan="7">and</cell>
+        <cell />
+        <cell colspan="13">accountability</cell>
+        <cell />
+        <cell colspan="3">are</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="9">paramount.</cell>
+        <cell />
+        <cell colspan="15">Furthermore,</cell>
+        <cell />
+        <cell colspan="5">neural</cell>
+        <cell colspan="3" />
+        <cell colspan="13">networks</cell>
+        <cell />
+        <cell colspan="11">struggle</cell>
+        <cell colspan="3" />
+        <cell colspan="5">with</cell>
+        <cell />
+        <cell colspan="5">tasks</cell>
+        <cell />
+        <cell colspan="13">requiring</cell>
+        <cell />
+        <cell colspan="9">reasoning,</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="87">generalization across domains, and incorporating structured domain knowledge.</cell>
+        <cell colspan="10" />
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="97">Symbolic reasoning, bycontrast, excels at representing and manipulating explicit knowledge</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="97">through logical rules and structured frameworks. Systems based on symbolic reasoning can</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="7">perform</cell>
+        <cell />
+        <cell colspan="11">inference,</cell>
+        <cell />
+        <cell colspan="5">derive</cell>
+        <cell colspan="3" />
+        <cell colspan="3">new</cell>
+        <cell />
+        <cell colspan="15">knowledge,</cell>
+        <cell />
+        <cell colspan="5">and</cell>
+        <cell />
+        <cell colspan="13">explain</cell>
+        <cell />
+        <cell colspan="3">their</cell>
+        <cell />
+        <cell colspan="13">decisions</cell>
+        <cell />
+        <cell colspan="3">in</cell>
+        <cell />
+        <cell colspan="7">human-</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="13">understandable</cell>
+        <cell />
+        <cell colspan="7">terms.</cell>
+        <cell />
+        <cell colspan="9">However,</cell>
+        <cell />
+        <cell colspan="5">they</cell>
+        <cell />
+        <cell colspan="5">are</cell>
+        <cell />
+        <cell colspan="9">limited</cell>
+        <cell />
+        <cell colspan="5">by</cell>
+        <cell colspan="3" />
+        <cell colspan="5">their</cell>
+        <cell />
+        <cell colspan="9">inability</cell>
+        <cell />
+        <cell colspan="3">to</cell>
+        <cell />
+        <cell colspan="5">learn</cell>
+        <cell />
+        <cell colspan="5">from</cell>
+        <cell />
+        <cell colspan="3">data</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="9">effectively</cell>
+        <cell />
+        <cell colspan="3">and</cell>
+        <cell />
+        <cell colspan="7">adapt</cell>
+        <cell />
+        <cell>to</cell>
+        <cell />
+        <cell colspan="9">dynamic</cell>
+        <cell />
+        <cell colspan="17">environments.</cell>
+        <cell />
+        <cell colspan="9">This</cell>
+        <cell />
+        <cell colspan="7">rigidity</cell>
+        <cell />
+        <cell colspan="9">makes</cell>
+        <cell />
+        <cell colspan="9">symbolic</cell>
+        <cell />
+        <cell colspan="7">systems</cell>
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="89">unsuitable for applications where data-driven learning and adaptability are crucial.</cell>
+        <cell colspan="8" />
+      </row>
+      <row>
+        <cell colspan="97" />
+      </row>
+      <row>
+        <cell colspan="21">Fig1. 3 AI paradigms</cell>
+        <cell colspan="76" />
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="11" cols="1">
+      <row>
+        <cell>2.1.1 Research questions</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>This study aims to address the following question: 1. Which architectures underpin neuro-symbolic integration? 2. How do these methods address explainability and reasoning? 3. What are the computational challenges and emerging trends?</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>This review aims to explore the existing research, summarize literature that addresses these questions, and enumerate and identify gaps in existing literature and suggestions for future work.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>3. Research approach This study performs the SLR based on the methodology inspired by PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines. PRISMA provides a framework for: (1) a systematic search across multiple databases, (2) applying explicit inclusion and exclusion criteria, (3) screening for relevance, and (4) synthesizing the findings.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>3.1 Searching criteria The information collection strategy is tailored to the arXiv, Science Direct, Google Scholar, ACM digital library, and Springer Link databases. Thestrings used to search forthe scientific papers in the database are given in Table 1.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>3.2 Data sources There are several search engines and scientific databases available online. This study particularly collected the data from the following databases. arXiv, Science Direct, Google Scholar, ACM digital library, and Springer Link. arXiv.org is a free distribution service and open-access archive for scholarly articles. Science Direct is a searchable web-based bibliographic database that provides access to full texts of scientific and medical publications from the Dutch publisher Elsevier and several small academic publishers. Google Scholar provides a simple way to search for scholarly literature broadly. Search across various disciplines and sources: articles, theses, and books. Springer Link is an online collection of peer-reviewed journals and book series published by Springer Publications. The ACM Digital Library (DL) is the world’s most comprehensive database of full-text articles and bibliographic literature covering computing and information technology.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="3" cols="1">
+      <row>
+        <cell>Table1. Search strings</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>3.3 Inclusion and exclusion criteria Due to time constraints and a limited number of papers required for this review, only 10 documents from the retrieved papers were included. Inclusion Criteria involved papers that:  Directly address "neuro-symbolic integration."  Are research articles (not book chapters, opinion pieces).  Published in peer-reviewed journals, conferences, or reputable pre-print archives like the arXiv database.  Their full text was available in English.  Focus on novel architectures, methodologies, or essential applications.  Are published after 2019.</cell>
+      </row>
+    </table>
+    <table rows="6" cols="4">
+      <row>
+        <cell>Database</cell>
+        <cell>query</cell>
+        <cell>No. of retrieved articles</cell>
+        <cell>URL</cell>
+      </row>
+      <row>
+        <cell>Springer link</cell>
+        <cell>("neuro-symbolic integration" OR "neural symbolic" OR "neurosymbolic AI") AND ("symbolic AI" OR "knowledge representation" OR "reasoning") AND ("neural networks" OR "deep learning")</cell>
+        <cell>234</cell>
+        <cell>https://link.springer.com/</cell>
+      </row>
+      <row>
+        <cell>Science direct</cell>
+        <cell>("neuro-symbolic integration" OR "neural symbolic" OR "neurosymbolic AI") AND ("symbolic AI" OR "knowledge representation" OR "reasoning") AND ("neural networks" OR "deep learning")</cell>
+        <cell>131</cell>
+        <cell>https://www.sciencedirect.com/</cell>
+      </row>
+      <row>
+        <cell>ACM</cell>
+        <cell>("neuro-symbolic" OR "neurosymbolic") AND (integration OR reasoning OR learning OR AI OR "symbolic logic" OR "knowledge representation")</cell>
+        <cell>198</cell>
+        <cell>https://dl.acm.org/</cell>
+      </row>
+      <row>
+        <cell>arxiV</cell>
+        <cell>("neuro-symbolic" OR "neurosymbolic") AND (integration OR reasoning OR learning OR "symbolic AI" OR "symbolic logic" OR "knowledge representation")</cell>
+        <cell>161</cell>
+        <cell>https://arxiv.org/</cell>
+      </row>
+      <row>
+        <cell>Google scholar</cell>
+        <cell>("neuro-symbolic" OR "neurosymbolic") AND (integration OR reasoning OR learning OR AI OR "symbolic logic" OR "knowledge representation")</cell>
+        <cell>11100</cell>
+        <cell>https://scholar.google.com/</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="11" cols="9">
+      <row>
+        <cell colspan="9">Exclusion Criteria involved papers that:  Do not primarily focus on neuro-symbolic integration (general AI, pure neural networks, pure symbolic AI).  Were duplicates.  Were Short papers, posters, or workshop abstracts without substantial content.  Are published before 2019.  Were published in non-English languages.</cell>
+      </row>
+      <row>
+        <cell colspan="9" />
+      </row>
+      <row>
+        <cell colspan="9">4. Brief overview of the selected papers</cell>
+      </row>
+      <row>
+        <cell colspan="9" />
+      </row>
+      <row>
+        <cell colspan="9">This section provides a brief overview of the ten papers selected for our systematic literature review. We discuss key information such as: main goal or contribution, type of integration (hybrid, unified, loosely coupled), neural component (CNN, RNN, Transformers), symbolic component (Knowledge Graph, Logic Rules, Ontologies), integration mechanism (Symbol grounding, rule injection, neural-symbolic reasoning), application domain (NLP, vision, robotics, reasoning), key findings/results, strengths/advantages and limitations/challenges mentioned by authors and finally, future work suggested by authors.</cell>
+      </row>
+      <row>
+        <cell colspan="9" />
+      </row>
+      <row>
+        <cell>4.1. Nawaz et al. (2025) , A review of neuro-symbolic learning for advanced cognitive systems.[1]</cell>
+        <cell />
+        <cell>AI</cell>
+        <cell />
+        <cell>integrating</cell>
+        <cell />
+        <cell>reasoning</cell>
+        <cell />
+        <cell>and</cell>
+      </row>
+      <row>
+        <cell colspan="9" />
+      </row>
+      <row>
+        <cell colspan="9">Provide a comprehensive overview of state-of-the-art neuro-symbolic methods, detailing the combination of learning and reasoning modules for constructing higher-order cognitive systems. The overview starts with an exploration of hybrid architectures, highlighting tightly coupled systems in which neural networks (convolutional, transformer-based models, etc.) operate on raw perceptual data and encode features in continuous representations, and symbolic processes (first-order logic, ontologies, rule-based systems, etc.) apply high-level constraints. The authors discuss specific integration mechanisms like grounding fuzzy logic in Logic Tensor Networks, probabilistic algebraic model counting in DeepProbLog, and the application of differentiable theorem proving. The authors demonstrate how the mechanisms allow gradient-based learning to propagate through symbolic layers. From visual question answering and robotics decision making to medical diagnosis, they write that hybrid models perform on par with and even surpass pure neural baselines on generalization under data paucity and offer interpretable reasoning traces. However, they warn that scalability is still a bottleneck: big knowledge graphs blow up computation, and maintaining real-time adaptability in dynamic worlds presents unsolved difficulties. To address these, they propose research in modular symbol libraries, automatic domain rule extraction, and ethical constraint embedding, thereby sketching a roadmap for next-generation neuro-symbolic systems.</cell>
+      </row>
+      <row>
+        <cell colspan="9" />
+      </row>
+      <row>
+        <cell colspan="9">4.2 Seth et al. (2023), Neurosymbolic AI: Why, What, and How[2] Sketch a principled "Why, What, and How" vision for constructing hybrid neurosymbolic AI, motivated by the need to reconcile data-driven learning with symbolic-level rigor. They classify integration into loosely coupled pipelines, wherein deep modules (CNNs for image feature encoding, Transformers for language) feed symbolic inference engines, and tighter interfaces, represented by the K Adapter, introduce external knowledge via parameterized adapters into pre-trained Transformers. Through large-scale experimental tests on benchmarks such as CLEVR, which measures compositional vision, SNLI, which measures natural language inference, and robotic navigation tasks simulated, the authors show hybrid</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="7" cols="1">
+      <row>
+        <cell>models to be better than purely neural and purely symbolic systems in accuracy, consistency of reasoning, and resilience to adversarial inputs. The study investigates two primary mechanisms: backpropagatable logic layers, which map predicates to soft truth values, and bidirectional message passing, which enhances neural embeddings using symbolic feedback. The authors underscore advantages such as transparent “glass box” decision logs and compliance in regulated domains (e.g., finance, healthcare). However, they concede that manual knowledge engineering and alignment of heterogeneous representations are labor- intensive. Looking ahead, Seth et al. call for automated rule induction, dynamic symbol libraries for plug-and-play reasoning, and optimization techniques to tame computational overhead.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>4.3 Pulicharla (2025), Neurosymbolic AI: Bridging neural networks and symbolic reasoning[3]</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>proposes a unified dual-layer architecture that seeks to connect neural perception and symbolic inference through effortless, bidirectional communication. In this architecture, a neural layer utilizes domain-specific deep networks such as ResNet for vision and BERT for language to receive structured embeddings converted into symbolic predicates by a grounding module. On the other hand, another differentiable logic engine, for example, Bayesian Logic Networks, leverages feedback from the outputs of symbolic reasoning to fine-tune network parameters via gradient signals. Pulicharla illustrates this action in visual question answering, where logical consistency tests prevent hallucinations that afflict pure neural models, and robotic path planning, where enforcement of encoded safety regulations prevents collisions. The primary finding of this research is that such tight coupling yields greater robustness to noisy adversaries and improves zero-shot generalization to novel rule combinations. Benefits include dynamic symbolic knowledge updating with no full network retraining and native compliance with safety or ethical restrictions. However, the author notes that the integration layer itself can become a bottleneck to performance as rule complexity grows, and large, expanding ontologies present significant bookkeeping. Future work is indicated in distributed symbolic repositories for scaling rule bases, edge computing variations for latency-sensitive applications, and interactive visualization aids that translate reasoning traces into stakeholder-friendly stories.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>4.4 Zhang et al. (2024), Neuro-Symbolic AI: Explainability, Challenges, and Future Trends[4] Tackle neuro-symbolic AI's explainability and usability challenges by suggesting a taxonomy of explainable hybrid models and charting future research directions. They begin by examining explainability desiderata—transparency, post hoc interpretability, and causal traceability—and chart current architectures (logic embeddings, neural theorem provers, neuro-symbolic pipelines) along these axes. Empirical comparisons in computer vision (scene graph parsing) and natural language processing (semantic parsing) demonstrate that embedding-based models offer smoother end-to-end training but at the cost of symbolic interpretability. In contrast, theorem-proving hybrids offer explicit chains of reasoning at the cost of training complexity. The authors outline three systemic problems: (1) symbol grounding drift, where embeddings drift away from intended logical semantics; (2) rule explosion, as complex tasks necessitate combinatorial rule sets; and (3) catastrophic forgetting when networks overwrite acquired symbolic structures. To mitigate these, Zhang et al. propose modular rule pruning methods, regularization-based continual learning grounded in symbol spaces, and meta learning for knowledge refinement automatically. Finally, they highlight upcoming trends, including commonsense knowledge bases like</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="13" cols="1">
+      <row>
+        <cell>ConceptNet, enhancing scalability with distributed reasoning services, and formalizing evaluation metrics that simultaneously account for accuracy, interpretability, and efficiency.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>4.5 Badreddine et al. (2022), Logic Tensor Networks[5]</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>Introduce Logic Tensor Networks (LTNs), aformalism combining fuzzylogic semantics and tensor-based neural computations for directly representing first-order logical constraints as learning objectives. LTNs represent predicates as parameterized neural functions from real- valued embeddings to truth values in [0,1], and the logical connectives are realized through differentiable t-norms. The paper explains the underlying math and shows how universal and existential quantifiers become aggregation operators. It includes manyexperiments on image understanding (e.g., classifying shapes based on logic) and completing knowledge graphs. The paper says that the results show LTNs perform better than neural models with no bounds when there is prior logical background knowledge, cutting down on erroneous inferences by as much as 40%. Their main strengths are easy application of background knowledge and easy integration with current deep learning systems. Weaknesses include sensitivity to the choiceof norm and aggregation approach, andscalability problems when quantifiers areused on large data sets. Future directions indicated by the authors are learning adaptive t norms, using hierarchical logic structures to organize large rules, and integrating LTNs with Bayesian neural networks to include probabilistic uncertainty.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>4.6 Manhaeve et al. (2021), Neural probabilisticlogic programming in DeepProbLog[6]</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>Present DeepProbLog, an extension of ProbLog that integrates neural predicates in a probabilistic logic programming framework. Neural networks (e.g., CNNs for digit recognition) supply predicate probabilities, which are then aggregated using algebraic model counting to reason about complex logical queries. DeepProbLog is presented in this work for various tasks, such as visual question answering on handwritten digit images and probabilistic program induction. Thefindings demonstrate that DeepProbLog performs state- of-the-art on CLEVR and improves over neural-only baselines for multi-step reasoning scenarios. The main advantages are end-to-end learnability of network parameters, probabilistic logic weights, and inherent uncertainty quantification. Challenges include the computational expense of symbolic inference, especially with numerous neural predicates, and the hardness of scaling to open-world settings with unknown facts. As future work, the authors suggest approximate inference methods, neural-guided proof search, and the generalization of DeepProbLog to continuous domains using hybrid logic–neural solvers.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>4.7 Garcez et al. (2019), Neural-Symbolic Computing: An Effective Methodology for Principled Integration of Machine Learning and Reasoning[7]</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>Trace the early history of neural symbolic computing, making a case for a principled approach to merging deep learning with formal reasoning. They formalize a spectrum of integration—from statistical relational learning to embedding-based rule extraction—and show through case studies (semantic parsing, knowledge base completion) how logic can inform network architecture and vice versa. Notably, they provide a process for rule extraction that yields propositional rules from trained neural networks via path analysis, with the outcome being interpretable rule sets with very little loss in accuracy. Their method is praised for providing a systematic framework: specify formal constraints, encode them into network loss functions, train, and extract improved symbolic models. Yet, the extraction process may be brittle when networks learn very distributed representations, and</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="13" cols="5">
+      <row>
+        <cell colspan="5">such an approach is not easily extensible to first-order logic. The authors suggest significant work investigating hybrid knowledge graph embeddings, dynamic grounding of extracted rules, and developing interactive tools for domain experts to enhance post- extraction rule sets.</cell>
+      </row>
+      <row>
+        <cell colspan="5" />
+      </row>
+      <row>
+        <cell colspan="5">4.8 Himabindu et al. (2023), Neuro-Symbolic AI: Integrating Symbolic Reasoning with Deep Learning[8]</cell>
+      </row>
+      <row>
+        <cell colspan="5" />
+      </row>
+      <row>
+        <cell colspan="5">Discuss the incorporation of symbolic reasoning components into central deep learning architectures, with priority given to a loosely coupled pipeline in which deep encoders (such as LSTM or Transformer models) produce structured representations that are then utilized by an external inference engine. This design is used in natural language dialogue systems, where a rule-based dialogue manager ensures adherence to business logic, and in medical image analysis, where a symbolic safety checker validates diagnostic predictions. Experiments show that pipeline integration retains the modularity of symbolic pieces, allowing rules to be updated without retraining the entire network, and achieves significant error recovery and interpretabilitybenefits. Theauthors note, however, that error propagation from neural to symbolic modules can harm end-to-end performance, and that it is difficult to keep changing neural embeddings aligned with static rule sets. They propose shared embedding spaces with periodic alignment fine-tuning and reinforcement learning-driven feedback loops to address these issues, pointing toward more robust, flexible pipelines.</cell>
+      </row>
+      <row>
+        <cell colspan="5" />
+      </row>
+      <row>
+        <cell colspan="5">4.9 Šír (2025), A computational perspective on neural-symbolic integration[10]</cell>
+      </row>
+      <row>
+        <cell colspan="5" />
+      </row>
+      <row>
+        <cell colspan="5">provides a computational view of neural symbolic integration, exploring the algorithmic and complexity characteristics of hybrid models. By representing integration mechanisms as compositions of Turing-complete symbolic processors and differentiable function approximators, Šír examines the theoretical trade-offs among expressivity, learnability, and computational cost. The paper places bound on sample complexity for learning logic augmented neural networks, showing that imposing symbolic priors can reduce the VC dimension and accelerate convergence under certain distributions. It also examines worst- case time complexity of reasoning layers (e.g., lifting logical quantifiers vs. grounding), and shows that approximate reasoning schemes are needed for tractability in large domains. Case studies used involve knowledge graph reasoning and stochastic planning, where design choices for scalable hybrid architectures are guided by complexity analyses. Šír proposes a theory-based integration strategy for future work on building automated complexity-aware compilers to trade off neural and symbolic costs at runtime.</cell>
+      </row>
+      <row>
+        <cell colspan="5" />
+      </row>
+      <row>
+        <cell>4.10 Vsevolodovna et al. (2025) Enhancing Large Language Neuro-Symbolic Integration and Ontological Reasoning [9]</cell>
+        <cell />
+        <cell>Models</cell>
+        <cell />
+        <cell>through</cell>
+      </row>
+      <row>
+        <cell colspan="5" />
+      </row>
+      <row>
+        <cell colspan="5">Discuss how ontological reasoning can boost large language models (LLMs), proposing a neuro-symbolic architecture that maps LLM embeddings to formal ontologies via a symbolic interface layer. They demonstrate that the injection of ontological constraints from domain- specific taxonomies into LLM fine-tuning improves factual coherence and reduces hallucinations in knowledge-critical applications such as clinical decision support and legal contract analysis. The integration mechanism employs a rule injection adapter that translates symbolic relations to embedding regularizers, guaranteeing representations of tokens maintain ontological hierarchies throughout the generation process. Experiments on medical question-answering test sets report a 12% reduction of factual errors over vanilla large</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="5" cols="1">
+      <row>
+        <cell>language model fine-tuning, and legal entailment tasks demonstrate a 9% accuracy improvement. Compliance strengths and traceable reasoning are emphasized by the authors but weaknesses are also discussed: the dependence on high-quality ontologies, possible over- constraining of model expressiveness, and engineering overhead of ontology-aligned adapters. Areas of future research are automated ontology curation, dynamic scheduling of adapters based on query complexity, and exploring multi-ontology alignment for cross- domain LLM applications.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>5 Synthesis of Findings based on Research Questions</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>5.1 Dominant Architectural Paradigms The analysis of the 10 papers determines three common architectural paradigms of neuro- symbolic integration, which are different approaches to integrating neural learning with symbolic reasoning capabilities. Tight Coupling with Differentiable Integration: This is the most advanced method of integration; wherein symbolic reasoning is incorporated into neural network frameworks in the form of differentiable layers. Logic Tensor Networks (Badreddine et al., 2022) realize this approach by employing fuzzy-logic semantics via tensor-based neural computations, thereby modeling predicates as parameterized neural functions from embeddings to truth degrees. Likewise, DeepProbLog (Manhaeve et al., 2021) incorporates neural predicates into probabilistic logic programming paradigms and thus facilitates end-to-end learning using algebraic model counting. Pulicharla (2025) suggests a common dual-layer architecture that is characterized by bidirectional communication between symbolic inference and neural perception layers, showing how differentiable logic engines can provide gradient signals that enhance network parameters. This kind of framework allows free gradient propagation across symbolic and neural elements and thus supports fully integrated learning systems. Modular Pipeline Integration: The second paradigm involves loosely coupled architectures in the sense that neural networks and symbolic reasoners are sequential but independent modules. Seth et al. (2023) call this classifying loosely coupled pipelines where deep modules like CNNs and Transformers provide symbolic inference engines. Himabindu et al. (2023) demonstrate how this approach is used in dialogue systems and medical image analysis, where deep encoders generate structured representations that are consumed by external inference engines. Garcez et al. (2019) advocate for this strategy with their rule- extraction pipeline that distills propositional rules from trained neural networks. This paradigm preserves the modularity of the symbolic components, allowing rule updates without retraining entire networks, but suffers from error propagation between modules. Hybrid Embedding-Based Integration: The third paradigm emphasizes incorporating symbolic knowledge into neural representations while maintaining some separation of concerns. Vsevolodovna et al. (2025) demonstrate an example by combining ontological reasoning with large language models using rule-injection adapters that translate symbolic relations to embedding regularizers. Seth et al. (2023) describe K-Adapter mechanisms injecting external knowledge in the form of parameterized adapters into pre-trained Transformers. Zhang et al. (2024) recognize logic embeddings as part of this paradigm, supporting end-to-end training with less jaggedness but facing issues of symbolic interpretability. This solution weighs the advantages of integration against computational efficiency at the expense of losing some level of symbolic transparency for practical advantages in implementation.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="1" cols="1">
+      <row>
+        <cell>Table 2. Architectures of NeSy AI in each study</cell>
+      </row>
+    </table>
+    <table rows="11" cols="4">
+      <row>
+        <cell colspan="4">Paper Title Author(s) Architecture / Goal Integration Mechanism</cell>
+      </row>
+      <row>
+        <cell>A Review of Neuro-Symbolic AI Integrating Reasoning and Learning for Advanced Cognitive Systems</cell>
+        <cell>Nawaz et al.[1]</cell>
+        <cell>All 3 Types (Review)</cell>
+        <cell>Comprehensive review of Logic Tensor Networks, DeepProbLog, hybrid embeddings, modular designs</cell>
+      </row>
+      <row>
+        <cell>Neurosymbolic AI: Why, What, and How</cell>
+        <cell>Seth et al.[2]</cell>
+        <cell>* Hybrid Embedding-  Based (Theorized)</cell>
+        <cell>Introduces K-Adapters: knowledge modules embedded in LLMs, training without modifying the base model</cell>
+      </row>
+      <row>
+        <cell>Neurosymbolic AI: Bridging Neural Networks and Symbolic Reasoning</cell>
+        <cell>Pulicharla [3]</cell>
+        <cell>Comparative/Analytical</cell>
+        <cell>Evaluates performance of various integration models (symbol-as-input, hybrid pipelines, differentiable logic)</cell>
+      </row>
+      <row>
+        <cell>Neuro-Symbolic AI: Explainability, Challenges, and Future Trends</cell>
+        <cell>Zhang et al.[4]</cell>
+        <cell>Goal-oriented (Explainability)</cell>
+        <cell>Highlights design needs for traceability, modular logging, and formal explanation layers</cell>
+      </row>
+      <row>
+        <cell>Logic Tensor Networks</cell>
+        <cell>Badreddine et al. [5]</cell>
+        <cell>Tight Coupling</cell>
+        <cell>Neural predicates and logic encoded as fuzzy functions; logic inference is fully differentiable</cell>
+      </row>
+      <row>
+        <cell>Neural Probabilistic Logic Programming in DeepProbLog</cell>
+        <cell>Manhaeve et al. [6]</cell>
+        <cell>Tight Coupling</cell>
+        <cell>Integrates neural networks as probabilistic predicates into Prolog using algebraic model counting</cell>
+      </row>
+      <row>
+        <cell>Neural-Symbolic Computing: An Effective Methodology for Principled Integration</cell>
+        <cell>Garcez et al.[7]</cell>
+        <cell>Modular Pipeline</cell>
+        <cell>Neural model for learning; symbolic rule engine for post hoc reasoning and rule extraction</cell>
+      </row>
+      <row>
+        <cell>Neuro-symbolic AI: Integrating Symbolic Reasoning with Deep Learning</cell>
+        <cell>Himabindu et al. [8]</cell>
+        <cell>Modular Pipeline</cell>
+        <cell>CNN feature extractor with symbolic rules applied to structured outputs; symbolic reasoning applied post-neural</cell>
+      </row>
+      <row>
+        <cell>A Computational Perspective on Neural-Symbolic Integration</cell>
+        <cell>Šír [10]</cell>
+        <cell>Goal-oriented (Theoretical)</cell>
+        <cell>Analyzes trade-offs in integration types using complexity theory, memory cost, and logic constraints</cell>
+      </row>
+      <row>
+        <cell>Enhancing LLMs through Neuro- Symbolic Integration and Ontological Reasoning</cell>
+        <cell>Vsevolodovna et al. [9]</cell>
+        <cell>Hybrid Embedding-Based</cell>
+        <cell>Injects domain-specific ontologies into LLMs via regularization constraints to enforce semantic grounding</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="5" cols="1">
+      <row>
+        <cell>5.2 Primary Applications and Use Cases The reviewed papers demonstrate neuro-symbolic integration across diverse application domains, with computer vision, natural language processing, and robotics representing the primary areas of focus, each presenting unique integration challenges and opportunities. Computer Vision Applications: Four papers (Badreddine et al., 2022; Manhaeve et al., 2021; Pulicharla, 2025; Zhang et al., 2024) extensively explore computer vision applications, particularly in visual question answering and scene understanding. Badreddine et al. demonstrate semantic image interpretation for geometric shape classification under logical compositions, showing how Logic Tensor Networks can enforce background knowledge to reduce inconsistent inferences by up to 40%. Manhaeve et al. apply DeepProbLog to answer visual questions over handwritten digits, achieving state-of-the-art performance on CLEVR benchmarks by combining CNN digit recognition with probabilistic logical reasoning. Pulicharla showcases visual question answering applications where logical consistency checks eliminate hallucinations common in pure neural models. Zhang et al. focus on scene graph generation, revealing how embedding-based methods provide smoother training while theorem-proving hybrids offer more transparent reasoning chains. These applications consistently demonstrate that symbolic constraints improve robustness and interpretability in visual reasoning tasks. Natural Language Processing Applications: Five papers (Seth et al., 2023; Pulicharla, 2025; Zhang et al., 2024; Himabindu et al., 2023; Vsevolodovna et al., 2025) explore NLP applications ranging from semantic parsing to large language model enhancement. Seth et al. demonstrate applications in natural language inference using SNLI benchmarks, showing how hybrid models surpass neural-only systems in accuracy and reasoning consistency. Zhang et al. focus on semantic parsing applications, comparing embedding-based methods with neural theorem provers for symbolic interpretability. Himabindu et al. apply pipeline integration to natural language dialoguesystems, whererule-based dialoguemanagers ensure business-logic compliance. Vsevolodovna et al. specifically target large language model enhancement through ontological reasoning, demonstrating 12% reductions in factual errors for medical QA and 9% accuracy improvements in legal entailment tasks. These applications highlight the particular value of symbolic integration for ensuring factual consistency and logical coherence in language understanding and generation.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>Robotics and Decision-Making Applications: Three papers (Nawaz et al., 2025; Pulicharla, 2025; Šír, 2025) address robotics applications, emphasizing safety, planning, and real-time decision-making constraints. Nawaz et al. identify robotics decision-making as a key domain where hybrid models excel in generalization under data scarcity while providing interpretable reasoning traces. Pulicharla demonstrates robotic path planning applications where encoded safety rules prevent collisions. This shows how tight integration yields superior robustness to adversarial noise and improved zero-shot generalization to unseen rule combinations. Šír (2025) examines stochastic planning applications from a computational complexity perspective, providing theoretical guidance for scalable hybrid architectures in dynamic environments. These applications consistently emphasize the critical importance of symbolic reasoning for safety-critical systems and real-time adaptability requirements.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>5.3 Key Benefits and Challenges The convergence of findings reflects uniform advantages and challenges throughout the literature examined, therefore offering perspective on the potential and limitationsof existing neuro-symbolic integration methods.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="1" cols="1">
+      <row>
+        <cell>Enhanced Interpretability and Explainability: Enhanced interpretability is uniformly presented across the literature as a fundamental advantage of neuro-symbolic integration. Zhang et al. (2024) particularly emphasize the problem of explainability through their taxonomy of explainable hybrid models, showing how theorem-proving hybrids provide transparent reasoning traces in contrast to pure neural methods. Seth et al. (2023) emphasize the value of transparent "glass-box" decision records, which are especially valuable in regulated sectors such as finance and healthcare. Garcez et al. (2019) provide significant contributions via rule-extraction paradigms producing explainable high-accuracy sets of rules. Himabindu et al. (2023) present compelling improvements in error recovery and interpretability with their combined pipeline approach. Vsevolodovna et al. (2025) highlight traceable reasoning abilities in clinical decision support systems. The continued focus throughout the literature suggests that interpretability constitutes one of the most developed and accepted strengths of neuro-symbolic integration. Improved Resilience and Generalization: Several works demonstrate the enhancement of resilience and generalization capabilities through symbolic constraints. Pulicharla (2025) demonstrates significant improvement in robustness to adversarial noise, as well as zero-shot generalization to new, unseen combinations of rules. Seth et al. (2023) point to better resilience to adversarial inputs on several benchmarks. Badreddine et al. (2022) report a reduction by 40% of inconsistent inferences when previously known logical knowledge is available. Nawaz et al. (2025) note that hybrids perform better than pure-neural baselines for generalization in data limitation scenarios. Šír (2025) provides theory justification via demonstration of how symbolic priors enable VC-dimension reduction and enhance convergence under certain distributions. These findings indicate that symbolic integration offers intrinsic learning efficiency and generalization capability advantages. Challenges of Computational Scalability: Notwithstanding the advantages presented, computational scalability is the biggest challenge in the reviewed literature. Nawaz et al. (2025) list scalability as a key limitation, whereby big knowledge graphs make computations more intensive and the need for real-time adaptability in dynamic settings creates unsolved challenges. Zhang et al. (2024) cite the rule explosion challenge, whereby complex tasks demand combinatorial collections of rules and hence result in computational bottlenecks. Badreddine et al. (2022) note scalability limitations that have been encountered in grounding quantifiers in large databases. Manhaeve et al. (2021) mention the computational expense of symbolic inference, especially with a large number of neural predicates. Pulicharla (2025) adds that integration layers may turn into performance bottlenecks with increasing complexity of rules. In aggregate, these observations suggest that computational efficiency is still the main barrier to large-scale uptake of neuro-symbolic methods. The problem of maintaining semantic consistency between symbolic representations and neural embeddings is prominent in many research papers. Zhang et al. (2024) point out the occurrence of symbol grounding drift as a widespread problem causing a drift of embeddings away from their desired logical semantics. Moreover, Seth et al. (2023) acknowledge that alignment of heterogeneous representations requires significant effort and manual knowledge engineering. Himabindu et al. (2023) acknowledge difficulties in ensuring consistency between dynamic neural embeddings and static rule sets. Garcez et al. (2019) note that rule extraction is a process that can be fragile when networks learn highly distributed representations. Vsevolodovna et al. (2025) speak to the dangers of overly constraining model expressivity via ontological alignment. Taken together, these results highlight the intrinsic difficulty in ensuring semantic coherence between disparate representational frameworks.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="3" cols="1">
+      <row>
+        <cell>6. Discussion 6.1 Interpretation of Findings The synthesis of results over the 10 papers in review reveals that neuro-symbolic integration has evolved from experimental techniques to functional frameworks with the promise of addressing real-world issues. However, there remain significant challenges for scalable and efficient integration. The literature demonstrates remarkable convergence on three seminal architectural paradigms each addressing various aspects of the integration problem while revealing inherent trade-offs between integration depth, computational efficiency, and symbol transparency. With respect to the initial research question concerning architectural foundations, the evidence strongly indicates that a close integration facilitated by differentiable integration constitutes the most theoretically grounded framework, allowing for genuine end-to-end learning with the-symbolic reasoning capabilities preserved. That Logic Tensor Networks and DeepProbLog can effectively preserve gradient flow across symbolic layers attests to the fact that there are mathematical frameworks for effective integration. Yet, widespread practical implementation of modular pipeline methods in most applications implies that engineering simplicity and computational efficiency tend to override theoretical elegance in actual deployments. The advent of hybrid embedding-based methods, especially in the case of large language model implementations, is a sign that the area is evolving practical trade- offs balancing integration advantages against implementation limitations. Following the second research question related to explainability and reasoning, the results demonstrate that the incorporation of neuro-symbolic methods always yields greater interpretability than purely neural methods. This benefit, nonetheless, is a function of the specific architectural design choice, highlighting a range of symbolic transparency. The record demonstrates that explainability is not an emergent property but has to be consciously engineered into the architecture, as seen in the trade-off between embedding-based methods that sacrifice symbolic interpretability for faster training and theorem-proving hybrids that maintain transparent chains of argument at computational cost. The ongoing focus on "glass- box" decision logs and traceable chains of reasoning across various studies reflects that the discipline has been able to overcome some of the intrinsic issues regarding neural network interpretability. The quality of explanations, however, differs considerably among various integration methods. The third research question on computational matters demonstrates that scalability is still the most fundamental obstacle to widespread adoption, as various studies have uncovered identical restrictions on rule explosion, symbol grounding difficulty, and the need for real- time flexibility. The computational study by Šír (2025) provides a theoretical account for these empirical results in that the issues under discussion are intrinsic rather than simply engineering problems. Yet, the developing trends of modular symbol libraries, computer- extracted rules, and distributed reason services show that the discipline is actively engaged in creating solutions with the promise of going beyond existing restrictions. The success of applications in individual domains such as medical diagnosis and legal reasoning implies that domain-specific implementations can lead the way to more general acceptance while computational efficiency gains are pursued.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>6.2 Comparison with Existing Literature/Theory The results obtained from this review not only affirm but also expand upon the established theoretical models concerning neuro-symbolic integration, simultaneously uncovering certain discrepancies between theoretical aspirations and their practical applications.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="3" cols="1">
+      <row>
+        <cell>Traditional theories pertaining to hybrid intelligent systems have highlighted the synergistic relationship between neural learning and symbolic reasoning, wherein neural networks are tasked with pattern recognition and symbolic systems oversee logical inference. The analyzed literature predominantly supports this theoretical basis, illustrating that each element offers unique functionalities that collectively improve the overall efficacy of the system. But the results go beyond complementarity to show more nuanced integration patterns. The effectiveness of differentiable methods, such as Logic Tensor Networks and DeepProbLog, indicates that the classical boundary between neural and symbolic processing is more porous than traditional theories would admit. These models demonstrate that symbolic reasoning can be embedded within neural computation graphs without compromising differentiability, contraryto the premisethat neural and symbolic processingmustbedisconnected. This result is consistent with developing cognitive architecture theories prioritizing the dominance of shared processing mechanisms over segregated cognitive modules. The persistence of problems with symbol grounding, evidenced across many studies, strengthens traditional theoretical arguments in artificial intelligence regarding the nexus between symbolic representations and the corresponding real-world referents. The fact that symbol grounding drift is a fundamental issue validates theoretical expectations of the complexity involved in ensuring semantic consistency between two different representational frameworks. Yet, practical solutions proposed in papers by Himabindu et al. and Vsevolodovna et al. indicate that engineering solutions involving shared embedding spaces along with periodical alignment can possibly yield acceptable solutions to such conceptual problems. The computational complexity findings partly belie optimistic theory expectations about efficiency gains from symbolic integration. Even though theories anticipated that symbolic constraints would reduce learning complexity by restricting the hypothesis space, the true reality revealed by a number of papers is that the integration overhead comes to overshadow such theoretical gains. The fact that this disparity exists suggests that current integration mechanisms do not automatically realize the optimal tradeoff anticipated by theory, and therefore there remains scope for future theoretical and practical innovation.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>6.3 Strengths and Limitations of the Reviewed Literature The reviewed literature enumerates a number of strengths that position neuro-symbolic integration as a mature and future research field. The variety in architectural approaches reported in the papers gives a wide-ranging perspective over a number of integration techniques, ranging from mathematically advanced models such as Logic Tensor Networks to application-focused pipeline methods. Uniformity of findings seen in various applications and domains lends strength to trust in the generalizability of substantial benefits like greater interpretability and greater robustness. The use of theoretical analysis (Šír, 2025) in combination with real-world applications provides conceptual foundations as well as empirical evidence for neuro-symbolic approaches. The experimental thoroughness shown throughout the literature is diverse but tends to be high as a majority of the studies incorporate proper baselines and experiment with standard benchmarks such as CLEVR, SNLI, and domain-specific datasets. Quantitative performance metrics as well as qualitative interpretability measures show the complexity of evaluating neuro-symbolic systems. In-depth mathematical formulations of their methods are provided in many reports to enable reproduction and theoretical examination. Open acknowledgment of limitations and difficulties in papers demonstrates scientific honesty and provides clear directions for further research.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="5" cols="1">
+      <row>
+        <cell>Yet, the existing literature has significant drawbacks that undermine the generalizability of the findings. Nearly all studies validate their approaches using artificial or meticulously crafted datasets, which might not capture the complexity and noise characteristics of real- world deployment scenarios. Although well-suited for their respective purposes, the evaluation metrics employed in different studies are far from uniform, thereby complicating direct comparisons between methodologies. Most studies emphasize proof-of-concept demonstrations over large-scale deployments, which raises unanswered questions regarding practical scalability and robustness. The temporal distribution of papers, most of which are very recent (2023-2025), means that most approaches haven't had extensive validation or iterative refinement. The lack of focus on optimizing computational efficiency across papers suggests that performance may have been a secondary priority to demonstrating feasibility. Most papers aim at single-application scenarios, with little consideration of cross-domain transfer or multi-domain fusion scenarios that would be common in practical deployments.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>6.4 Limitations of This Review This systematic literature review also possesses some significant limitations in the interpretation of the results and conclusions. The most significant limitation is the comparatively low number of papers included (10) that were restricted by the narrow focus and time frame of this review. While these papers were selected to capture different approaches and applications in neuro-symbolic integration, they were not able to cover the wholediscipline in theirexplanations,and significant contributions mayhave been excluded. The search method was systematic but limited to specific databases and search terms that may have potentially missed significant work published in niche environments or under different nomenclature. The focus on articles published between 2019-2025 provides an up- to-date perspective but may have missed foundational work that stillinfluences the field. The language restriction to English publications may have missed significant contributions from non-English-speaking research communities. A single reviewer conducted the review, with potential for bias in paper selection, quality determination, and data extraction. Whilesystematic procedures were employed to minimize bias, the lack of multiple independent reviewers is a methodological limitation. While adequate for evaluating neuro-symbolic integration papers, the quality evaluation criteria may not have measured all aspects of research quality or real-world relevance. Although the thematicsynthesis method is suitable fordetermining trends and patterns across various studies, it may have unintentionally reduced intricate technical methodologies into artificially simplistic characterizations or otherwise disregarded essential but subtle differences between similar approaches. In addition, emphasis on architectural paradigms and application domains may have led to the exclusion of theoretical foundations or evaluation techniques equally vital to an understanding of the development of the field.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>6.5 Implications for Research and Practice The results of this survey hold significant implications for researchers and practitioners working in the area of neuro-symbolic integration, proposing numerous strategic paths for the future development and application of these technologies. For researchers, agreement on three architectures gives a clear template for positioning novel contributions and recognizing hitherto under-valued integration approaches. The continued focus on robustness and interpretability implies that these attributes must continue to be the cornerstone of evaluation metrics. Simultaneously, the ubiquity of computation scalability issues suggests that advances in efficiency must be a fundamental research priority.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="3" cols="1">
+      <row>
+        <cell>Success on application areas of medical diagnosis, legal reasoning, and robotics suggests that researchers concentrate on detailed interactions with specific application areas rather than general-purpose integration frameworks. The study confirms the argument that viable neuro- symbolic systems require explicit consideration of domain constraints, available knowledge sources, and acceptable trade-offs between interpretability and performance. Researchers would also need to give high priority to standardizing evaluation metrics and benchmarks that would allow comparison of alternative methods meaningfully and cumulative progress in the area. For developers considering the deployment of neuro-symbolic systems, the findings suggest that modular pipeline approaches will be the most feasible entry point, with interpretability gains and low integration complexity as well as computational overhead. The fact that embedding-based solutions have succeeded in large language model applications has the implication that incremental integration methods are more feasible than complete system redesigns. Practitioners must balance their requirements for interpretability, robustness, and computational efficiency quite carefully, as the optimal architectural decision is very sensitive to these priorities. Computational scalability issues reported in the literature imply that practitioners need to leverage vast amounts of computational resources and explore distributed deployment strategies for applications at large scale. Symbol grounding issues imply that effective deployment demands rigorous attention to knowledge representation and maintenance processes, potentially necessitating continuous human expertise for semantic coherence. The findings for greater robustness and generalization indicate that neuro-symbolic methods can be especially valuable for safety-critical applications or domains where training data is limited, thereby meriting the added complexity and computational expense.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>7. Conclusion 7.1 Summary of main findings This systematic review of neuro-symbolic integration here reveals a field that has shifted from the realm of abstract concepts to applications that can solve real problems in several application domains. The survey of 10 recent papers identifies three dominant architectural paradigms: close coupling through differentiable forms of integration, modular pipeline- based approaches, and hybrid embedding-based methods, with varying trade-offs between integration depth, computational efficiency, and symbolic interpretability. Concerning the initial research question on architectural foundations, the outcome is that differentiable integration frameworks such as Logic Tensor Networks and DeepProbLog represent the most theoretically well-founded solution for neuro-symbolic integration. The frameworks allow for true end-to-end learning while still allowing symbolic reasoning capabilities. Real-world applications tend to prefer modular pipeline solutions that preserve component autonomyand limit computational complexity, thereby suggesting agap between theoretical ideals and real-world implementation. The second explainability and reasoning question demonstrates that neuro-symbolic integration consistently achieves more interpretability than neural-only solutions, with "glass-box" decision logs and traceable reasoning trails as mature capabilities with various architectural design choices. The degree of symbolic transparency, on the other hand, varies significantly, with embedding-based methods sacrificing interpretability for computational efficiency and theorem-proving hybrids maintaining transparent reasoning chains at a higher computational cost. To the third research question regarding computational matters, the results are that scalability is the foremost obstacle to large-scale deployment. This is characterized by rule explosion, symbol grounding complexity, and real-time adaptability demands, which are significant</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="5" cols="1">
+      <row>
+        <cell>challenges across the majority of approaches. Yet, current trends toward automated rule extraction, modular symbol libraries, and distributed reasoning services indicate that viable solutions are being developed in order to mitigate these fundamental limitations.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>7.2 Overall Conclusion The present situation of neuro-symbolic integration is that of a field in transition from theoretical frameworks to practical systems capable of solving important real-world issues. Convergence with highly mature architectural frameworks, along with empirically demonstrated gains in both interpretability and reliability, indicates that the basic problems of integration have been substantially solved. Nonetheless, the fact that challenges persist in terms of computational scalability and symbol grounding indicates that broader adoption will demand sustained technical innovation and cautious examination of application-dependent trade-offs. Its strength is in leveraging the pattern recognition capabilities of neural networks and the logical reasoning that is inherent in symbolic methods, thus providing hybrid structures that are more robust than either approach alone. Further demonstration of increased interpretability, robustness, and better generalization across a wide range of applications testifies to neuro-symbolic integration as an effective paradigm for achieving trustworthy and explainable AI systems. The potential of neuro-symbolic integration in the future appears strongest in domain- specific applications where interpretability and logical consistency advantages justify the increased computational cost. Safety-critical applications, regulatory compliance applications, and knowledge-rich domains are most attractive deployment contexts where neuro-symbolic systems' unique strengths offer a clear value proposition.</cell>
+      </row>
+      <row>
+        <cell />
+      </row>
+      <row>
+        <cell>7.3 Future Work The consolidation of results identifies a number of important research directions that would help drive the area of neuro-symbolic integration forward substantially. The quest for computational efficiency stands out as the most pressing concern, highlighting advances in approximate reasoning algorithms, distributed symbolic processing architectures, and hardware-accelerated integration paradigms that may alleviate the current computational burdens preventing large-scale implementations. Automated knowledge acquisition and maintenance is another key area of research, as the human knowledge engineering effort found in many of these papers is a significant barrier to real-world applicability. Automated rule induction from bulk data, dynamic knowledge base update mechanisms, and self-supervised approaches to symbol grounding capable of ensuring semantic consistency with minimal human effort are all topics for future research. Standardization of evaluation methods and criteria has become a necessity to enable systematic progress and meaningful comparison of different approaches. The field would benefit from the creation of comprehensive evaluation frameworks that test accuracy, interpretability, computational efficiency, and robustness on multiple application domains simultaneously. Additionally, research on cross-domain transfer and multi-domain integration scenarios would provide insight into the generalizability of neuro-symbolic methods beyond applications within a single domain. Underlying theory needs to be developed further, especially to comprehend the inherent trade-offs of neural vs. symbolic processing, to deduce complexity-aware integration algorithms, and to facilitate formal assurances of hybrid system performance. These kinds of theoretical improvements should guide the creation of automatic tools for the optimal selection of architectures and integration parameter tuning in accordance with particular application demands and restrictions.</cell>
+      </row>
+    </table>
+  </page>
+  <page>
+    <table rows="41" cols="3">
+      <row>
+        <cell colspan="3">8. References</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[1]</cell>
+        <cell />
+        <cell>“Areview of neuro-symbolicAI integrating reasoning and learning for advanced cognitive systems, Uzma Nawaz</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>a, Mufti Anees-ur-Rahaman b, Zubair Saeed c.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[2]</cell>
+        <cell />
+        <cell>A. Sheth, K. Roy, and M. Gaur, “NeurosymbolicAI -- why, what, and how,” arXiv [cs.AI], 2023.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[3]</cell>
+        <cell />
+        <cell>M. R. Pulicharla, “NeurosymbolicAI: Bridging neural networks and symbolic reasoning,” World J. Adv. Res. Rev..,</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>vol. 25, no. 1, pp. 2351–2373, 2025.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[4]</cell>
+        <cell />
+        <cell>X. Zhang and V. S. Sheng, “Neuro-SymbolicAI: Explainability, Challenges, and Future Trends,” arXiv [cs.AI],</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>2024.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[5]</cell>
+        <cell />
+        <cell>S. Badreddine,A. d’Avila Garcez, L. Serafini, and M. Spranger, “Logic tensor networks,” Artif. Intell., vol. 303,</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>no. 103649, p. 103649, 2022.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[6]</cell>
+        <cell />
+        <cell>R. Manhaeve, S. Dumančić, A. Kimmig, T. Demeester, and L. De Raedt, “Neural probabilistic logic programming</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>in DeepProbLog,” Artif. Intell., vol. 298, no. 103504, p. 103504, 2021.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[7]</cell>
+        <cell />
+        <cell>A. D. Garcez, M. Gori, L. C. Lamb, L. Serafini, M. Spranger, and S. N. Tran, “Neural-symbolic computing: An</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>effective methodology for principled integration of machine learning and reasoning,” arXiv [cs.AI], 2019.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[8]</cell>
+        <cell />
+        <cell>M. Himabindu, Revathi, M. Gupta, A. Rana, P. K. Chandra, and H. S. Abdulaali, “Neuro-symbolicAI: Integrating</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>symbolic reasoning with deep learning,” in 2023 10th IEEE Uttar Pradesh Section International Conference on</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>Electrical, Electronics and Computer Engineering (UPCON), 2023.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[9]</cell>
+        <cell />
+        <cell>R. I. M. Vsevolodovna and M. Monti, “Enhancing large Language Models through neuro-symbolic integration and</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>ontological reasoning,” arXiv [cs.AI], 2025.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell>[10]</cell>
+        <cell />
+        <cell>G. Šír, “Acomputational perspective on neural-symbolic integration,” Neurosymbolic Artificial Intelligence, vol.</cell>
+      </row>
+      <row>
+        <cell colspan="3" />
+      </row>
+      <row>
+        <cell colspan="2" />
+        <cell>1, pp. 1–12, 2025.</cell>
+      </row>
+    </table>
+  </page>
+</document>
